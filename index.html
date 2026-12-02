@@ -777,11 +777,11 @@
 <div class="updates" role="region" aria-label="Latest news">
   <div class="u-label"><span class="pulse"></span> Latest</div>
   <div class="u-track">
-    <span class="u-item"><b>Nov 2026</b> <span>New workflow: endometrium snRNA-seq pseudobulk with TF/pathway activity and donor-robustness checks</span></span>
-    <span class="u-item"><b>Nov 2026</b> <span>Released five new CI-tested workflows on public ENCODE, TCGA and single-cell data</span></span>
-    <span class="u-item"><b>Dec 2026</b> <span>CTCF/MYC study accepted in <i>Nucleic Acids Research</i> (co-author)</span></span>
+    <span class="u-item"><b>Dec 2026</b> <span>Accepted in <i>Nucleic Acids Research</i>: transcriptional attenuation promotes nuclear export of MYC mRNAs (co-author)</span></span>
     <span class="u-item"><b>Nov 2026</b> <span>MHH-NB-11 neuroblastoma WGS: MYCN-containing amplicon classified ecDNA-positive, with chr2–chr13 junctions pointing to a chromosomal component; experimental validation under way</span></span>
     <span class="u-item"><b>Nov 2026</b> <span>LAN-5 neuroblastoma WGS: MYCN amplicon reconstructed and classified ecDNA-positive</span></span>
+    <span class="u-item"><b>Nov 2026</b> <span>New workflow: endometrium snRNA-seq pseudobulk with TF/pathway activity and donor-robustness checks</span></span>
+    <span class="u-item"><b>Nov 2026</b> <span>Released five new CI-tested workflows on public ENCODE, TCGA and single-cell data</span></span>
     <span class="u-item"><b>Jul 2026</b> <span>Released CI-tested, Zenodo-archived code for both published gene-prioritisation methods</span></span>
     <span class="u-item"><b>Jan 2026</b> <span>CTCF/MYC preprint on bioRxiv (co-author)</span></span>
     <span class="u-item"><b>2026</b> <span>Lung squamous cell carcinoma paper in print, <i>J Biomol Struct Dyn</i> 44(3)</span></span>
@@ -981,12 +981,15 @@
         <span class="kicker">New · Cancer WGS / ecDNA</span>
         <b>MYCN amplicon reconstruction in <span class="nb">LAN-5</span> <span class="nb">(LA-N-5)</span> neuroblastoma</b>
         <span>Public short-read WGS (ENA ERR10075187, 383.6 M read pairs) run through my AmpliconSuite / nf-core/circdna workflow. AmpliconClassifier calls the MYCN-containing amplicon <b>ecDNA-positive</b> (MYCN copy number ≈&nbsp;212); the top 455&nbsp;kb candidate cycle is closed by a junction supported by <b>241 reads</b> matching a 56&nbsp;bp insertion.</span>
-        <span>The same workflow on <span class="nb">MHH-NB-11</span> calls a MYCN-containing feature ecDNA-positive (MYCN copy number ≈&nbsp;198), while two chr2–chr13 junctions point to a chromosomal (HSR) component as well.</span>
         <span class="note">Computational predictions: physical circularity and location are being validated experimentally in the group.</span>
         <a href="https://github.com/arjunbioinfo/ecDNA-WGS-circdna" target="_blank" rel="noopener">Workflow code →</a>
       </div>
     </article>
     <div class="work-grid">
+      <article class="work-card">
+        <figure><img src="assets/work-mhh-lan5-mycn.png" alt="MYCN amplification in MHH-NB-11 and LAN-5: CNVkit bin log2 ratios across chromosome 2 and the sequence included in each aggregate ecDNA prediction; the LAN-5 prediction spans NBAS, DDX1, MYCN and CYRIA, the MHH-NB-11 prediction only the MYCN region" width="1400" height="700" loading="lazy"></figure>
+        <div class="cap"><b>MYCN ecDNA in MHH-NB-11 vs LAN-5</b><span>Public DepMap WGS of MHH-NB-11 (1.05 billion reads) through the same workflow: the MYCN-containing feature is called ecDNA-positive (MYCN copy number ≈&nbsp;198), and all ten modelled junctions on its MYCN paths have read support. Unlike LAN-5, the amplicon excludes DDX1 and CYRIA, and two chr2–chr13 junctions point to a chromosomal (HSR) component; experimental validation is under way.</span><a href="https://github.com/arjunbioinfo/ecDNA-WGS-circdna" target="_blank" rel="noopener">Workflow code →</a></div>
+      </article>
       <article class="work-card">
         <figure><img src="assets/work-endometrium-snrna.png" alt="Harmony-integrated UMAP of endometrial nuclei by cell type and by cycle preparation, and cell-type composition per donor" width="1400" height="455" loading="lazy"></figure>
         <div class="cap"><b>Endometrium snRNA-seq, donor-level pseudobulk</b><span>Public snRNA-seq data (16 donors, 93,064 nuclei), programmed vs natural cycle. Glandular epithelium makes up a larger share of nuclei in programmed cycles (44% vs 22%), and 79% of glandular DEGs hold when any single donor is left out.</span><a href="https://github.com/arjunbioinfo/endometrium-snrna-pseudobulk" target="_blank" rel="noopener">View code →</a></div>
@@ -1027,7 +1030,7 @@
       <article class="code-card">
         <div class="repo"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg> ecDNA-WGS-circdna</div>
         <h3>Reproducible ecDNA detection from WGS</h3>
-        <p>Version-pinned wrapper around nf-core/circdna with per-branch parameter files for AmpliconArchitect and Circle-Map detection.</p>
+        <p>Version-pinned wrapper around nf-core/circdna with per-branch parameter files for AmpliconArchitect and Circle-Map detection. Applied to public WGS of the MYCN-amplified neuroblastoma lines <span class="nb">LAN-5</span> and <span class="nb">MHH-NB-11</span>.</p>
         <div class="code-tags"><span>Nextflow</span><span>nf-core</span><span>AmpliconSuite</span><span>CI</span><span class="hl">Zenodo DOI</span></div>
         <div class="code-links"><a href="https://github.com/arjunbioinfo/ecDNA-WGS-circdna" target="_blank" rel="noopener">Repository →</a>
           <a href="https://doi.org/10.5281/zenodo.24392071" target="_blank" rel="noopener">Software DOI</a></div>
